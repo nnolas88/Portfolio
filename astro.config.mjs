@@ -6,20 +6,35 @@ import starlight from '@astrojs/starlight';
 export default defineConfig({
 	integrations: [
 		starlight({
-			title: 'My Docs',
-			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/withastro/starlight' }],
+			title: 'Nikhil - Data Analyst',
+			description: 'Portfolio of Nikhil - MS Business Analytics graduate specializing in data-driven solutions',
+			social: [
+				{ icon: 'linkedin', label: 'LinkedIn', href: 'https://linkedin.com/in/nikhil2003' },
+				{ icon: 'email', label: 'Email', href: 'mailto:nikhil.chauhan0603@gmail.com' }
+			],
 			sidebar: [
 				{
-					label: 'Guides',
+					label: 'About',
 					items: [
-						// Each item here is one entry in the navigation menu.
-						{ label: 'Example Guide', slug: 'guides/example' },
+						{ label: 'Home', slug: 'index' },
 					],
 				},
 				{
-					label: 'Reference',
-					autogenerate: { directory: 'reference' },
+					label: 'Professional',
+					items: [
+						{ label: 'Experience', slug: 'experience' },
+						{ label: 'Projects & Skills', slug: 'projects' },
+					],
 				},
+				{
+					label: 'Connect',
+					items: [
+						{ label: 'Contact', slug: 'contact' },
+					],
+				},
+			],
+			customCss: [
+				'./src/styles/custom.css',
 			],
 		}),
 	],
