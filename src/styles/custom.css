@@ -1,0 +1,99 @@
+:root {
+	--sl-color-accent-low: #1e3a8a;
+	--sl-color-accent: #3b82f6;
+	--sl-color-accent-high: #60a5fa;
+	--sl-color-white: #ffffff;
+	--sl-color-gray-1: #f9fafb;
+	--sl-color-gray-2: #f3f4f6;
+	--sl-color-gray-3: #e5e7eb;
+	--sl-color-gray-4: #d1d5db;
+	--sl-color-gray-5: #6b7280;
+	--sl-color-gray-6: #374151;
+	--sl-color-text: #1f2937;
+	--sl-color-bg: #ffffff;
+}
+
+[data-theme='dark'] {
+	--sl-color-accent-low: #0f172a;
+	--sl-color-accent: #3b82f6;
+	--sl-color-accent-high: #93c5fd;
+	--sl-color-black: #0f172a;
+	--sl-color-gray-1: #1e293b;
+	--sl-color-gray-2: #334155;
+	--sl-color-gray-3: #475569;
+	--sl-color-gray-4: #64748b;
+	--sl-color-gray-5: #94a3b8;
+	--sl-color-gray-6: #cbd5e1;
+	--sl-color-text: #e2e8f0;
+	--sl-color-bg: #0f172a;
+}
+
+.hero {
+	background: linear-gradient(135deg, var(--sl-color-accent-low) 0%, var(--sl-color-accent) 100%);
+	margin-inline: calc(-1 * var(--sl-content-pad-x));
+	padding-inline: var(--sl-content-pad-x);
+}
+
+.hero h1,
+.hero .tagline,
+.hero p,
+.hero * {
+	color: var(--sl-color-white) !important;
+}
+
+.hero .sl-link-card {
+	background-color: rgba(255, 255, 255, 0.1);
+	border-color: rgba(255, 255, 255, 0.2);
+}
+
+.hero .sl-link-card:hover {
+	background-color: rgba(255, 255, 255, 0.2);
+}
+
+aside.sidebar,
+aside.sidebar nav,
+aside.sidebar a,
+aside.sidebar .top-level > li > details > summary,
+aside.sidebar .top-level > li > a {
+	background-color: var(--sl-color-bg);
+	color: var(--sl-color-text);
+}
+
+[data-theme='dark'] aside.sidebar,
+[data-theme='dark'] aside.sidebar nav,
+[data-theme='dark'] aside.sidebar a,
+[data-theme='dark'] aside.sidebar .top-level > li > details > summary,
+[data-theme='dark'] aside.sidebar .top-level > li > a {
+	background-color: var(--sl-color-gray-1);
+	color: var(--sl-color-white);
+}
+
+h1, h2, h3 {
+	color: var(--sl-color-text);
+}
+
+[data-theme='dark'] h1, 
+[data-theme='dark'] h2, 
+[data-theme='dark'] h3 {
+	color: var(--sl-color-white);
+}
+
+.card {
+	transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+	transform: translateY(-4px);
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+a {
+	color: var(--sl-color-accent);
+	text-decoration: none;
+	transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+	color: var(--sl-color-accent-high);
+	text-decoration: underline;
+}
